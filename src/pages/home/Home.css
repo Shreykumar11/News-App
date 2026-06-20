@@ -1,0 +1,23 @@
+.homeWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+    margin: 32px 0;
+}
+
+.newsWrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+}
+
+.homeWrapper h1 {
+    font-size: 45px;
+}

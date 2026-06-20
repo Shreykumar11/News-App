@@ -1,0 +1,14 @@
+.footerWrapper {
+    background-color: #222222;
+    color: #1ba94c;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding: 20px;
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    font-size: large;
+}

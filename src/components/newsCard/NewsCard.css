@@ -1,0 +1,62 @@
+.cardWrapper {
+    width: 15rem;
+    height: 20rem;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.5s;
+    margin: 20px;
+    background-color: black;
+}
+
+.cardWrapper:hover {
+    transform: scale(1.08);
+}
+
+.cardWrapper img {
+    width: 100%;
+    height: 40%;
+    object-fit: cover;
+}
+
+.detailWrapper {
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.detailWrapper h3 {
+    color: red;
+    font-size: large;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.detailWrapper p {
+    color: white;
+    font-size: small;
+    padding-top: 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.linkWrapper a {
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 5px;
+    padding: 5px;
+}
+
+.btnWrapper {
+    background-color: orange;
+    color: black;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+}

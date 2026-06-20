@@ -1,0 +1,55 @@
+.loginWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: calc(100vh - 150px);
+}
+
+.formWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 30%;
+    height: 50vh;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    padding: 10px 0;
+}
+
+.emailWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.emailWrapper input {
+    padding: 5px;
+    border-radius: 10px;
+    width: 40vh;
+    border: none;
+}
+
+.emailWrapper label {
+    font-size: larger;
+}
+
+.btnWrapper {
+    background-color: orange;
+    padding: 5px;
+    border-radius: 10px;
+    width: 20vh;
+    border: none;
+}
+
+.btnWrapper:hover {
+    color: white;
+    background-color: green;
+    cursor: pointer;
+}
